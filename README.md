@@ -1,16 +1,39 @@
-# React + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<img src="docs/images/cover.webp" width="100%" alt="Milne&#x27;s Method screenshots">
 
-Currently, two official plugins are available:
+# Milne's Method
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**An interactive guide to Milne's predictor-corrector method for differential equations**
 
-## React Compiler
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+<img src="https://img.shields.io/badge/React%20Router-CA4245?style=flat-square&logo=reactrouter&logoColor=white" alt="React Router">
+<img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite">
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+<a href="https://milnes-method.vercel.app"><b>Live site</b></a>
 
-## Expanding the ESLint configuration
+</div>
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Screenshots
+
+<img src="docs/images/screen-1.webp" width="100%" alt="Predicted and corrected values">
+
+<sub>Predicted and corrected values</sub>
+
+## Features
+
+- Enter an equation and starting values, and see each predicted and corrected step
+- Chart comparing predicted and corrected values
+- Pages on advantages, limitations and use cases
+
+## Run locally
+
+```bash
+git clone https://github.com/imamhossenbu/milnes-method.git
+cd milnes-method
+npm install
+npm run dev
+```
